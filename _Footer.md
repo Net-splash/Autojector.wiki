@@ -2,11 +2,11 @@
 In case your service should be resolved at by a more complex logic and ca not be simply added with only one implmentation you can use this feature.
 
 You should implement 
-```
-ITransientFactory<T>
-IScopFactorye<T>
-ISingletonFactory<T>
-```
+
+`ITransientFactory<T>`
+`IScopFactorye<T>`
+`ISingletonFactory<T>`
+
 This will make the class as a factory and any `TService` will be injected using the method `GetService` implemented by the factory.
 
 Implementation examples:
